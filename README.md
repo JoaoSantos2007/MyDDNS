@@ -54,7 +54,7 @@ sudo pacman -S --needed base-devel curl
 On Debian/Ubuntu:
 
 ```bash
-sudo apt update && sudo apt install -y build-essential libcurl4-openssl-dev
+sudo apt update && sudo apt install -y build-essential libcurl4-openssl-dev pkgconf
 ```
 
 ## Building
